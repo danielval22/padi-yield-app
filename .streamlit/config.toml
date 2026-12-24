@@ -1,0 +1,38 @@
+[server]
+enableStaticServing = true
+maxUploadSize = 300
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "viewer"
+
+[theme]
+base = "light"
+primaryColor = "#00703c"
+backgroundColor = "#f4f7f5"
+secondaryBackgroundColor = "#e2f1e4"
+textColor = "#111a15"
+linkColor = "#00703c"
+borderColor = "#d5dfd8"
+baseRadius = "11px"
+font = "'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif"
+headingFont = "'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif"
+headingFontWeights = [750, 700, 650, 650, 650, 650]
+
+[[theme.fontFaces]]
+family = "Plus Jakarta Sans"
+url = "app/static/fonts/plus-jakarta-sans-latin-wght-normal.woff2"
+weight = "200 800"
+style = "normal"
+
+[[theme.fontFaces]]
+family = "Outfit"
+url = "app/static/fonts/outfit-latin-wght-normal.woff2"
+weight = "100 900"
+style = "normal"
+
+[theme.sidebar]
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#edf2ee"
