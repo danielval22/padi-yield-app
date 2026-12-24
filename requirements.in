@@ -1,0 +1,15 @@
+# Dependensi langsung. requirements.txt dikunci dari file ini untuk Python 3.12 + Debian 11 (Streamlit Community Cloud).
+streamlit==1.66.0
+streamlit-folium==0.27.4
+folium==0.20.0
+rasterio==1.5.2
+geopandas==1.2.0
+pyogrio==0.13.0
+shapely==2.2.0
+pyproj==3.8.0
+scikit-learn==1.9.1
+joblib==1.6.0
+numpy==2.5.4
+pandas==3.0.6
+altair
+pillow

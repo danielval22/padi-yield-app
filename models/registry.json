@@ -1,0 +1,190 @@
+{
+  "schema_version": 1,
+  "models": [
+    {
+      "id": "sleman-2024-mt1",
+      "name": "Sleman MT1 2024 (demo)",
+      "region": "Sleman",
+      "location": {
+        "lat": -7.715,
+        "lon": 110.36
+      },
+      "year": 2024,
+      "season": "MT1",
+      "features": [
+        "ndvi"
+      ],
+      "target": "Produktivitas gabah kering giling (GKG)",
+      "target_unit": "t/ha",
+      "metrics": {
+        "r2": 0.569,
+        "rmse": 0.403,
+        "n": 320,
+        "validation": "5-fold cross-validation"
+      },
+      "ndvi_range_train": [
+        0.661,
+        0.88
+      ],
+      "descriptors": {
+        "elevation_m": 251.798,
+        "slope_deg": 1.802,
+        "aspect_northness": -0.448,
+        "aspect_eastness": -0.152,
+        "rainfall_mm": 2617.797
+      },
+      "sklearn_version": "1.9.1",
+      "file": "sleman-2024-mt1.joblib",
+      "author": "Contoh (demo)",
+      "demo": true
+    },
+    {
+      "id": "bantul-2024-mt1",
+      "name": "Bantul MT1 2024 (demo)",
+      "region": "Bantul",
+      "location": {
+        "lat": -7.875,
+        "lon": 110.34
+      },
+      "year": 2024,
+      "season": "MT1",
+      "features": [
+        "ndvi"
+      ],
+      "target": "Produktivitas gabah kering giling (GKG)",
+      "target_unit": "t/ha",
+      "metrics": {
+        "r2": 0.702,
+        "rmse": 0.352,
+        "n": 320,
+        "validation": "5-fold cross-validation"
+      },
+      "ndvi_range_train": [
+        0.661,
+        0.879
+      ],
+      "descriptors": {
+        "elevation_m": 71.697,
+        "slope_deg": 1.431,
+        "aspect_northness": -0.169,
+        "aspect_eastness": -0.012,
+        "rainfall_mm": 2253.214
+      },
+      "sklearn_version": "1.9.1",
+      "file": "bantul-2024-mt1.joblib",
+      "author": "Contoh (demo)",
+      "demo": true
+    },
+    {
+      "id": "kulonprogo-2023-mt2",
+      "name": "Kulon Progo MT2 2023 (demo)",
+      "region": "Kulon Progo",
+      "location": {
+        "lat": -7.86,
+        "lon": 110.17
+      },
+      "year": 2023,
+      "season": "MT2",
+      "features": [
+        "ndvi"
+      ],
+      "target": "Produktivitas gabah kering giling (GKG)",
+      "target_unit": "t/ha",
+      "metrics": {
+        "r2": 0.583,
+        "rmse": 0.366,
+        "n": 320,
+        "validation": "5-fold cross-validation"
+      },
+      "ndvi_range_train": [
+        0.661,
+        0.879
+      ],
+      "descriptors": {
+        "elevation_m": 90.154,
+        "slope_deg": 1.534,
+        "aspect_northness": -0.313,
+        "aspect_eastness": 0.011,
+        "rainfall_mm": 2350.813
+      },
+      "sklearn_version": "1.9.1",
+      "file": "kulonprogo-2023-mt2.joblib",
+      "author": "Contoh (demo)",
+      "demo": true
+    },
+    {
+      "id": "lomboktengah-2023-mt1",
+      "name": "Lombok Tengah MT1 2023 (demo)",
+      "region": "Lombok Tengah",
+      "location": {
+        "lat": -8.7,
+        "lon": 116.27
+      },
+      "year": 2023,
+      "season": "MT1",
+      "features": [
+        "ndvi"
+      ],
+      "target": "Produktivitas gabah kering giling (GKG)",
+      "target_unit": "t/ha",
+      "metrics": {
+        "r2": 0.439,
+        "rmse": 0.355,
+        "n": 320,
+        "validation": "5-fold cross-validation"
+      },
+      "ndvi_range_train": [
+        0.66,
+        0.879
+      ],
+      "descriptors": {
+        "elevation_m": 120.0,
+        "slope_deg": 1.8,
+        "aspect_northness": 0.0,
+        "aspect_eastness": 0.0,
+        "rainfall_mm": 1450.0
+      },
+      "sklearn_version": "1.9.1",
+      "file": "lomboktengah-2023-mt1.joblib",
+      "author": "Contoh (demo)",
+      "demo": true
+    },
+    {
+      "id": "bandung-2024-mt1",
+      "name": "Bandung MT1 2024 (demo)",
+      "region": "Bandung",
+      "location": {
+        "lat": -7.0,
+        "lon": 107.6
+      },
+      "year": 2024,
+      "season": "MT1",
+      "features": [
+        "ndvi"
+      ],
+      "target": "Produktivitas gabah kering giling (GKG)",
+      "target_unit": "t/ha",
+      "metrics": {
+        "r2": 0.711,
+        "rmse": 0.395,
+        "n": 320,
+        "validation": "5-fold cross-validation"
+      },
+      "ndvi_range_train": [
+        0.661,
+        0.879
+      ],
+      "descriptors": {
+        "elevation_m": 680.0,
+        "slope_deg": 3.5,
+        "aspect_northness": 0.05,
+        "aspect_eastness": -0.02,
+        "rainfall_mm": 2350.0
+      },
+      "sklearn_version": "1.9.1",
+      "file": "bandung-2024-mt1.joblib",
+      "author": "Contoh (demo)",
+      "demo": true
+    }
+  ]
+}

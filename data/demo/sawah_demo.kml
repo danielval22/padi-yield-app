@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document id="root_doc">
+<Schema name="sawah_demo" id="sawah_demo">
+	<SimpleField name="nama" type="string"></SimpleField>
+</Schema>
+<Folder><name>sawah_demo</name>
+  <Placemark id="sawah_demo.1">
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#sawah_demo">
+		<SimpleData name="nama">Petak 01</SimpleData>
+	</SchemaData></ExtendedData>
+      <Polygon><outerBoundaryIs><LinearRing><coordinates>110.309708518446,-7.81103301613641 110.323211466647,-7.81151284270898 110.323196328526,-7.82091007575583 110.309590883868,-7.82088804616323 110.309708518446,-7.81103301613641</coordinates></LinearRing></outerBoundaryIs></Polygon>
+  </Placemark>
+  <Placemark id="sawah_demo.2">
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#sawah_demo">
+		<SimpleData name="nama">Petak 02</SimpleData>
+	</SchemaData></ExtendedData>
+      <Polygon><outerBoundaryIs><LinearRing><coordinates>110.334562614113,-7.81205364836673 110.344064889105,-7.81202773203102 110.344054540352,-7.81865691100776 110.334967539452,-7.81864269915908 110.334562614113,-7.81205364836673</coordinates></LinearRing></outerBoundaryIs></Polygon>
+  </Placemark>
+  <Placemark id="sawah_demo.3">
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#sawah_demo">
+		<SimpleData name="nama">Petak 03</SimpleData>
+	</SchemaData></ExtendedData>
+      <Polygon><outerBoundaryIs><LinearRing><coordinates>110.360879579038,-7.81100243687025 110.372096139565,-7.81136104353983 110.372085077723,-7.81876363620526 110.361306674611,-7.81874747270837 110.360879579038,-7.81100243687025</coordinates></LinearRing></outerBoundaryIs></Polygon>
+  </Placemark>
+  <Placemark id="sawah_demo.4">
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#sawah_demo">
+		<SimpleData name="nama">Petak 04</SimpleData>
+	</SchemaData></ExtendedData>
+      <Polygon><outerBoundaryIs><LinearRing><coordinates>110.386713605151,-7.81073195125039 110.397447305775,-7.81115636167994 110.397438826357,-7.81707029204386 110.387231729033,-7.81705560813171 110.386713605151,-7.81073195125039</coordinates></LinearRing></outerBoundaryIs></Polygon>
+  </Placemark>
+  <Placemark id="sawah_demo.5">
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#sawah_demo">
+		<SimpleData name="nama">Petak 05</SimpleData>
+	</SchemaData></ExtendedData>
+      <Polygon><outerBoundaryIs><LinearRing><coordinates>110.310673619459,-7.83526158082797 110.317428019901,-7.83503282044993 110.317419477216,-7.84027634939582 110.310247362027,-7.84026466485114 110.310673619459,-7.83526158082797</coordinates></LinearRing></outerBoundaryIs></Polygon>
+  </Placemark>
+  <Placemark id="sawah_demo.6">
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#sawah_demo">
+		<SimpleData name="nama">Petak 06</SimpleData>
+	</SchemaData></ExtendedData>
+      <Polygon><outerBoundaryIs><LinearRing><coordinates>110.337472928815,-7.83790542529526 110.345860115628,-7.83756955373445 110.34585206874,-7.8427218052225 110.337843117547,-7.84270928628743 110.337472928815,-7.83790542529526</coordinates></LinearRing></outerBoundaryIs></Polygon>
+  </Placemark>
+  <Placemark id="sawah_demo.7">
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#sawah_demo">
+		<SimpleData name="nama">Petak 07</SimpleData>
+	</SchemaData></ExtendedData>
+      <Polygon><outerBoundaryIs><LinearRing><coordinates>110.361829150749,-7.83754771034631 110.370570374117,-7.83785759327567 110.370557344636,-7.84652530525698 110.361382117445,-7.84651148246169 110.361829150749,-7.83754771034631</coordinates></LinearRing></outerBoundaryIs></Polygon>
+  </Placemark>
+  <Placemark id="sawah_demo.8">
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#sawah_demo">
+		<SimpleData name="nama">Petak 08</SimpleData>
+	</SchemaData></ExtendedData>
+      <Polygon><outerBoundaryIs><LinearRing><coordinates>110.388272889295,-7.8373713818292 110.3959173289,-7.83702962187003 110.395907655419,-7.84373641385942 110.38816616778,-7.84372523445059 110.388272889295,-7.8373713818292</coordinates></LinearRing></outerBoundaryIs></Polygon>
+  </Placemark>
+  <Placemark id="sawah_demo.9">
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#sawah_demo">
+		<SimpleData name="nama">Petak 09</SimpleData>
+	</SchemaData></ExtendedData>
+      <Polygon><outerBoundaryIs><LinearRing><coordinates>110.309349983554,-7.86076937318377 110.32245475934,-7.86047175560751 110.32244382688,-7.86720911371153 110.308971573934,-7.86718715191209 110.309349983554,-7.86076937318377</coordinates></LinearRing></outerBoundaryIs></Polygon>
+  </Placemark>
+  <Placemark id="sawah_demo.10">
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#sawah_demo">
+		<SimpleData name="nama">Petak 10</SimpleData>
+	</SchemaData></ExtendedData>
+      <Polygon><outerBoundaryIs><LinearRing><coordinates>110.336111309587,-7.86131117451783 110.343443796023,-7.86140736305566 110.343436355293,-7.86613952663367 110.33559292515,-7.86612718716259 110.336111309587,-7.86131117451783</coordinates></LinearRing></outerBoundaryIs></Polygon>
+  </Placemark>
+  <Placemark id="sawah_demo.11">
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#sawah_demo">
+		<SimpleData name="nama">Petak 11</SimpleData>
+	</SchemaData></ExtendedData>
+      <Polygon><outerBoundaryIs><LinearRing><coordinates>110.362025705846,-7.86219493759449 110.369813560149,-7.86256666180808 110.369804128345,-7.86881457971669 110.362140711994,-7.86880300260386 110.362025705846,-7.86219493759449</coordinates></LinearRing></outerBoundaryIs></Polygon>
+  </Placemark>
+  <Placemark id="sawah_demo.12">
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#sawah_demo">
+		<SimpleData name="nama">Petak 12</SimpleData>
+	</SchemaData></ExtendedData>
+      <Polygon><outerBoundaryIs><LinearRing><coordinates>110.388415970257,-7.86079600112686 110.398300211216,-7.86062137786239 110.39829077469,-7.86716990597983 110.388584033556,-7.86715588014548 110.388415970257,-7.86079600112686</coordinates></LinearRing></outerBoundaryIs></Polygon>
+  </Placemark>
+  <Placemark id="sawah_demo.13">
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#sawah_demo">
+		<SimpleData name="nama">Petak 13</SimpleData>
+	</SchemaData></ExtendedData>
+      <Polygon><outerBoundaryIs><LinearRing><coordinates>110.30894616257,-7.88769130644512 110.316223144213,-7.88774029027737 110.316207693544,-7.89714064164118 110.309277653442,-7.89712925361198 110.30894616257,-7.88769130644512</coordinates></LinearRing></outerBoundaryIs></Polygon>
+  </Placemark>
+  <Placemark id="sawah_demo.14">
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#sawah_demo">
+		<SimpleData name="nama">Petak 14</SimpleData>
+	</SchemaData></ExtendedData>
+      <Polygon><outerBoundaryIs><LinearRing><coordinates>110.336368736409,-7.88695256405965 110.344794385009,-7.8871141739222 110.344784908098,-7.89313329407094 110.336366079646,-7.89312002643084 110.336368736409,-7.88695256405965</coordinates></LinearRing></outerBoundaryIs></Polygon>
+  </Placemark>
+  <Placemark id="sawah_demo.15">
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#sawah_demo">
+		<SimpleData name="nama">Petak 15</SimpleData>
+	</SchemaData></ExtendedData>
+      <Polygon><outerBoundaryIs><LinearRing><coordinates>110.361299240909,-7.88861272514109 110.370352658865,-7.88913717293203 110.370345461894,-7.89389294267166 110.361601295203,-7.89387969187146 110.361299240909,-7.88861272514109</coordinates></LinearRing></outerBoundaryIs></Polygon>
+  </Placemark>
+  <Placemark id="sawah_demo.16">
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#sawah_demo">
+		<SimpleData name="nama">Petak 16</SimpleData>
+	</SchemaData></ExtendedData>
+      <Polygon><outerBoundaryIs><LinearRing><coordinates>110.387466311811,-7.88751120491777 110.396131342448,-7.88737152670661 110.396123228313,-7.89296323202876 110.387377592092,-7.89295051931836 110.387466311811,-7.88751120491777</coordinates></LinearRing></outerBoundaryIs></Polygon>
+  </Placemark>
+</Folder>
+</Document></kml>
